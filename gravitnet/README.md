@@ -57,7 +57,7 @@ Permissive for research, modification, integration — protective against pure c
 
 ## Related Links
 
-- 🌐 Website: https://gravit.space
+- 🌐 Website: https://gravitopennetwork.org
 - 📬 Substack: https://gravitopennetworkfoundation.substack.com
 - 🐦 X: [@GravitNet](https://x.com/GravitNet) · [@bensaufer](https://x.com/bensaufer)
 - 📜 Documentation & litepaper: in progress (watch repo & Substack)
